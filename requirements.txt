@@ -1,0 +1,4 @@
+flask
+pandas
+scikit-lean
+gunicorn
