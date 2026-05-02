@@ -1,4 +1,4 @@
 flask
 pandas
-scikit-lean
+scikit-learn
 gunicorn
